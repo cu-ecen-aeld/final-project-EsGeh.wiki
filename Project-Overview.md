@@ -1,0 +1,65 @@
+# Project Overview
+
+# Overview
+
+The goal of this project is to create an embedded device that receives data from sensors, makes this data available to user-space processes and possibly sends signals to other devices depending on incoming data.
+The personal aim is to practice writing Linux device drivers to access specific hardware and apply common tools and practices for embedded systems.
+The work is split into several goals, of which only the *Minimum Goal* is considered a requirement for this course. The *Advanced Goal* is optional and the *Long-Term Goal* is not expected to be realized as part of this course, due to limitations of time.
+
+## Minimum Goal:
+
+- Take incoming data from sensors
+- Provide a web GUI that shows sensor data
+
+## Advanced Goal:
+
+- send signals depending on the input data that can be used to trigger other devices
+- The GUI should enable the user to control when output signals should be triggered based on the sensor data
+
+## Long-Term Goal:
+
+Leverage the system to realize a useful household application, such as: measuring daylight through a daylight sensor to automatically close the curtain on sundown.
+However this requires building custom hardware and is not considered a requirement for this course.
+
+# Target Build System
+
+The Project uses [buildroot](https://buildroot.org/).
+
+# Hardware Platform
+
+For sake of simplicity, I am using the [Raspberry Pi Model 4 B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/).
+This MuC Platform is by any means overdimensioned, but is well established, has a huge community and brings all necessary components.
+I consider this project a prototype, which may be ported to some other more efficient platform later.
+
+# Open Source Projects Used
+
+Any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments: N/A
+
+# Previously Discussed Content
+
+Any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis: N/A
+
+# New Content
+
+New content I plan to cover with my assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class:
+
+- Kernel module for an I2C device
+- High-level user-space services such as a web server and GUI
+
+# Shared Material
+
+Any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others: N/A
+
+# Source Code Organization
+
+TBD: Modify the content below:
+
+Buildroot or Yocto Repository will be hosted at [TBD]
+
+ApplicationX code will be hosted in in a repository at [TBD]
+
+We request X additional repositories for application Y and Z.
+
+# Schedule Page
+
+TBD: Include link to shared schedule wiki page below.
