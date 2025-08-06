@@ -7,18 +7,20 @@ The long-term aim is to build a system capable of measuring daylight through a d
 The higher level goal of this project is to practice writing Linux device drivers to access specific hardware and apply common tools and practices for embedded systems.
 The work is split into several goals, of which only the *Minimum Goal* is considered a requirement for this course. The *Advanced Goal* is optional and the *Long-Term Goal* is not expected to be realized as part of this course, due to limitations of time.
 
-## Minimum Goal:
+![System Block Diagram](https://github.com/cu-ecen-aeld/final-project-EsGeh/blob/main/doc/imgs/block_diagram.svg)
+
+## Minimum Goal
 
 - MCU receives incoming data from sensors: At least 1 light sensor
 - Kernel module & user space library make sensor data accessible to user space programs
 - Provide a web GUI that displays sensor data
 
-## Advanced Goal:
+## Advanced Goal
 
 - MCU sends signals depending on the input data that can be used to trigger other devices: At least light an LED as a proof of concept
 - GUI enables the user to control when output signals should be triggered based on the sensor data
 
-## Long-Term Goal:
+## Long-Term Goal / Outlook
 
 Leverage the system to realize a useful household application, such as: measuring daylight through a daylight sensor to automatically close the curtain on sundown.
 This requires building custom hardware and is not considered a requirement for this course.
