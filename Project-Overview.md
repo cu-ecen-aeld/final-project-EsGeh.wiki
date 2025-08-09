@@ -56,14 +56,10 @@ Any portion of the project leveraged from other coursework or using [components 
 
 # Source Code Organization
 
-TBD: Modify the content below:
+Buildroot repository will be hosted at the [main repository](https://github.com/cu-ecen-aeld/final-project-EsGeh)
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+(TODO) The kernel module + library for sensor data will be hosted at some repository yet to be created.
 
 # Schedule Page
 
-TBD: Include link to shared schedule wiki page below.
+The project schedule is to be found at [project schedule page](https://github.com/orgs/house-automation-proof-of-concept/projects/2).
