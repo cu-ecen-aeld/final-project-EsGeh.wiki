@@ -56,7 +56,10 @@ Any portion of the project leveraged from other coursework or using [components 
 
 # Source Code Organization
 
-Buildroot repository will be hosted at the [main repository](https://github.com/cu-ecen-aeld/final-project-EsGeh)
+- [wiki page](https://github.com/cu-ecen-aeld/final-project-EsGeh/wiki/Project-Overview): documentation
+- [main repository](https://github.com/house-automation-proof-of-concept/final-project-assignment-house-automation-poc): repo that holds the source code for the project
+- [course repository](https://github.com/cu-ecen-aeld/final-project-EsGeh): a stub that serves as an entry point for the grading procedure of this course
+- [project schedule page](https://github.com/orgs/house-automation-proof-of-concept/projects/2)
 
 (TODO) The kernel module + library for sensor data will be hosted at some repository yet to be created.
 
