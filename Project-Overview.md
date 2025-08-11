@@ -1,4 +1,4 @@
-# Project Overview
+# House Automation Proof of Concept
 
 # Overview
 
