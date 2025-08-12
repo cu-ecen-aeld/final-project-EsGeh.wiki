@@ -63,6 +63,12 @@ Any portion of the project leveraged from other coursework or using [components 
 
 (TODO) The kernel module + library for sensor data will be hosted at some repository yet to be created.
 
+# Group Overview
+
+Team project members:
+
+- [EsGeh](https://github.com/EsGeh): All planning and implementation is done by myself
+
 # Schedule Page
 
 The project schedule is to be found at [project schedule page](https://github.com/orgs/house-automation-proof-of-concept/projects/2).
