@@ -31,9 +31,10 @@ The Project uses [buildroot](https://buildroot.org/).
 
 # Hardware Platform
 
-For sake of simplicity, I am using the [Raspberry Pi Model 4 B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/).
+- MCU: For sake of simplicity, I am using the [Raspberry Pi Model 4 B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/).
 This MCU Platform is by any means overdimensioned, but is well established, has a huge community and brings all necessary components.
 I consider this project a prototype, which may be ported to some other more efficient platform later.
+- Light Sensor: The project uses the [TSL25911](https://www.waveshare.com/wiki/TSL25911_Light_Sensor)
 
 # Open Source Projects Used
 
