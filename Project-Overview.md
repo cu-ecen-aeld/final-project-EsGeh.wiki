@@ -65,7 +65,7 @@ Any portion of the project leveraged from other coursework or using [components 
 
 # Group Overview
 
-Team project members:
+## Team project members
 
 - [EsGeh](https://github.com/EsGeh): All planning and implementation is done by myself
 
